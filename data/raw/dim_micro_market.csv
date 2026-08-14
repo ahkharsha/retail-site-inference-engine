@@ -1,0 +1,11 @@
+market_id,macro_neighborhood,zoning_type,distance_to_nearest_metro_m,public_parking_capacity,liquor_license_eligibility,flood_vulnerability_index
+MKT_001,Koramangala 5th Block,Commercial,910,97,1,0.46
+MKT_002,Whitefield EPIP,IT Park,1344,126,1,0.73
+MKT_003,Indiranagar 100ft Rd,Commercial,1180,109,1,0.26
+MKT_004,HSR Layout Sector 2,Mixed-Use,1145,113,1,0.51
+MKT_005,Electronic City Phase 1,IT Park,1688,140,1,0.57
+MKT_006,Bellandur ORR,IT Park,2219,62,1,0.14
+MKT_007,Marathahalli Bridge,Mixed-Use,516,11,1,0.59
+MKT_008,Jayanagar 4th Block,Residential,1288,97,1,0.24
+MKT_009,Malleswaram 8th Cross,Residential,380,47,1,0.15
+MKT_010,BTM Layout 2nd Stage,Mixed-Use,1532,139,1,0.86
